@@ -1,0 +1,13 @@
+ollama
+chromadb
+pdfplumber
+langchain
+langchain-core 
+langchain-community
+langchain-ollama
+langchain-text-splitters
+unstructured
+unstructured[all-docs]
+sentence-transformers
+elevenlabs
+streamlit
